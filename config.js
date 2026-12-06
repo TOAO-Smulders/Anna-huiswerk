@@ -1,6 +1,6 @@
-// Supabase-gegevens van dit project. De anon/publishable key is bedoeld voor in de browser;
+// Supabase-gegevens van dit project. De publishable key is bedoeld voor in de browser;
 // de rechten worden afgedwongen door de regels in de database (supabase/schema.sql).
 window.HW_CONFIG = {
-  SUPABASE_URL: 'VUL_IN',
-  SUPABASE_KEY: 'VUL_IN'
+  SUPABASE_URL: 'https://hodnkthgyaewvnrnkezu.supabase.co',
+  SUPABASE_KEY: 'sb_publishable_YBwIH-6EhGtYW2bhhy7FGA_5fX6kstG'
 };
